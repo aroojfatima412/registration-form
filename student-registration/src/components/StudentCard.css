@@ -1,0 +1,51 @@
+
+.student-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(37, 77, 59, 0.08);
+  border: 1px solid #e5efe5;
+  transition: 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+}
+
+.student-avatar {
+  background: #e5efe5;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.student-card h3 {
+  color: #254d3b;
+  margin-top: 15px;
+}
+
+.student-card p {
+  color: #718274;
+  font-size: 14px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.student-card button {
+  background: #254d3b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.student-card button:hover {
+  background: #789b79;
+}
